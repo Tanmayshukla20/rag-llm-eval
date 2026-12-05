@@ -1,0 +1,284 @@
+{
+  "experiment": "G-11-G-12",
+  "golden_dataset": "goldens/faithfulness_dataset.json",
+  "generator_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "nli_verifier": "cross-encoder/nli-deberta-v3-small",
+  "judge_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "device": "mps",
+  "generator_dtype": "torch.float16",
+  "max_new_tokens": 256,
+  "repetition_penalty": 1.05,
+  "nli_entailment_threshold": 0.6,
+  "deepeval_threshold": 0.7,
+  "evaluation_method": "direct_sequential_metric_measure",
+  "generation_statistics": {
+    "passed_first_attempt": 1,
+    "passed_after_retry": 0,
+    "abstained": 14,
+    "final_verification_failures": 14,
+    "claims_checked": 65,
+    "unsupported_claims_reported_by_verifier": 60
+  },
+  "faithfulness": {
+    "metric": "Faithfulness",
+    "threshold": 0.7,
+    "evaluated_cases": 15,
+    "failed_cases": 0,
+    "average_score": 0.9667,
+    "pass_count": 14,
+    "pass_rate_percent": 93.33,
+    "case_results": [
+      {
+        "test_case": 1,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 121.2
+      },
+      {
+        "test_case": 2,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 139.27
+      },
+      {
+        "test_case": 3,
+        "score": 0.5,
+        "success": false,
+        "reason": "The score is 0.50 because the retrieval context states that MMLU Pro removed the most basic questions and added reasoning-based questions, contradicting the claim that it did the opposite.",
+        "error": null,
+        "elapsed_seconds": 176.84
+      },
+      {
+        "test_case": 4,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 119.39
+      },
+      {
+        "test_case": 5,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 136.06
+      },
+      {
+        "test_case": 6,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 144.92
+      },
+      {
+        "test_case": 7,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 111.59
+      },
+      {
+        "test_case": 8,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 80.83
+      },
+      {
+        "test_case": 9,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 115.75
+      },
+      {
+        "test_case": 10,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 66.21
+      },
+      {
+        "test_case": 11,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 168.31
+      },
+      {
+        "test_case": 12,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 120.47
+      },
+      {
+        "test_case": 13,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 285.71
+      },
+      {
+        "test_case": 14,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 78.45
+      },
+      {
+        "test_case": 15,
+        "score": 1.0,
+        "success": true,
+        "reason": "There are no contradictions between the actual output and the retrieval context.",
+        "error": null,
+        "elapsed_seconds": 82.92
+      }
+    ]
+  },
+  "answer_relevancy": {
+    "metric": "Answer Relevancy",
+    "threshold": 0.7,
+    "evaluated_cases": 15,
+    "failed_cases": 0,
+    "average_score": 0.0667,
+    "pass_count": 1,
+    "pass_rate_percent": 6.67,
+    "case_results": [
+      {
+        "test_case": 1,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because the response does not provide specific information about VIBE testing or its relevance to deploying an LLM app.",
+        "error": null,
+        "elapsed_seconds": 98.17
+      },
+      {
+        "test_case": 2,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 70.13
+      },
+      {
+        "test_case": 3,
+        "score": 1.0,
+        "success": true,
+        "reason": "The score cannot be higher because the question asks about improvements compared to the original MMLU model, which does not contain any irrelevant statements.",
+        "error": null,
+        "elapsed_seconds": 244.84
+      },
+      {
+        "test_case": 4,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 78.94
+      },
+      {
+        "test_case": 5,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 97.0
+      },
+      {
+        "test_case": 6,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because the question asks for reasoning on using LLMs instead of simple string matching, which was not addressed in the irrelevant statements.",
+        "error": null,
+        "elapsed_seconds": 86.8
+      },
+      {
+        "test_case": 7,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 90.48
+      },
+      {
+        "test_case": 8,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 93.1
+      },
+      {
+        "test_case": 9,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because the task requires explaining what saturation means in the context of benchmarks, which was not addressed in the irrelevant statements.",
+        "error": null,
+        "elapsed_seconds": 85.2
+      },
+      {
+        "test_case": 10,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score cannot be higher because the statement does not address how safety issues and quality issues are evaluated.",
+        "error": null,
+        "elapsed_seconds": 99.14
+      },
+      {
+        "test_case": 11,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because the statement does not address how additional data affects LLM knowledge.",
+        "error": null,
+        "elapsed_seconds": 78.16
+      },
+      {
+        "test_case": 12,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because the provided question does not contain any relevant information related to storing data during production conversation logs.",
+        "error": null,
+        "elapsed_seconds": 118.85
+      },
+      {
+        "test_case": 13,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 83.48
+      },
+      {
+        "test_case": 14,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 65.9
+      },
+      {
+        "test_case": 15,
+        "score": 0.0,
+        "success": false,
+        "reason": "The score is 0.00 because there are no irrelevant statements in the actual output.",
+        "error": null,
+        "elapsed_seconds": 74.07
+      }
+    ]
+  }
+}

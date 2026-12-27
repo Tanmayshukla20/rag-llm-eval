@@ -258,10 +258,3 @@ rag-llm-eval/
 └── README.md
 ```
 
-## 12. Future Direction
-
-The long-term goal is to develop a reproducible evaluation and optimization framework that can be applied to different RAG applications.
-
-The focus is on making LLM evaluation more systematic by combining quality measurement, safety checks, performance benchmarking and regression detection into a single workflow.
-
-**This project is a work in progress. I am continuously experimenting, measuring results and improving the framework.**

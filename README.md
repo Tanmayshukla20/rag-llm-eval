@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36894106/README.1.md)
+
 # RAG-Based LLM Evaluation & Optimization Framework
 
 **An end-to-end framework for evaluating, benchmarking and improving the quality, safety and performance of Retrieval-Augmented Generation (RAG) applications.**
@@ -84,6 +84,42 @@ The following is an example of a recorded experimental snapshot from the G-11/G-
 The next experiments focus on improving faithfulness without sacrificing answer relevance.
 
 For standardized baseline-versus-candidate comparisons, the framework also generates evaluation snapshots containing metric values and experiment metadata.
+
+## 4. Experimental Results
+
+The framework evaluates retrieval quality, answer faithfulness
+and answer relevancy across multiple experiments.
+
+### Retrieval Evaluation
+
+| Metric | Score |
+|---|---:|
+| Contextual Recall | 0.93 |
+| Contextual Precision | 0.99 |
+
+### Generator Evaluation
+
+| Experiment | Faithfulness | Answer Relevancy |
+|---|---:|---:|
+| E1 – Baseline | 0.49 | 0.79 |
+| E2 | 0.48 | 0.94 |
+| E4 | 0.72 | 0.48 |
+| E5 | 0.51 | 0.93 |
+| E6 | 0.68 | 0.34 |
+| E7 | 0.54 | 0.62 |
+| G-11/G-12 | 0.9667 | 0.0667 |
+
+
+
+### Additional Evaluation
+
+A later 15-case evaluation recorded:
+
+| Metric | Score |
+|---|---:|
+| Correctness | 0.69 |
+| Completeness | 0.66 |
+| Combined Pass Rate | 67.2 (11/15) |
 
 ## 5. Cost and Speed
 
